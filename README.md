@@ -11,18 +11,18 @@ I have made the concept of DevOps my favorite field and try to learn a little mo
 - [SkYNewZ/enigma](https://github.com/SkYNewZ/enigma) - Toy 1-to-1 iOS messenger whose encryption faithfully simulates an Enigma I machine: SwiftUI app, blind Go relay, shared protobuf contract.
 - [SkYNewZ/maree](https://github.com/SkYNewZ/maree) - App iOS native (SwiftUI) de consultation hors ligne de fiches d&#39;espèces sous-marines
 - [SkYNewZ/claude-code-qwen](https://github.com/SkYNewZ/claude-code-qwen) - Try to use Qwen with Claude Code
-- [SkYNewZ/claude-code-bootstrap](https://github.com/SkYNewZ/claude-code-bootstrap) - Bootstrap idempotent d&#39;un poste Claude Code (macOS/Linux) : outils CLI, configuration, plugins et MCP, via Homebrew ou Mise. Aucun secret versionné.
+- [SkYNewZ/claude-code-setup](https://github.com/SkYNewZ/claude-code-setup) - Ma configuration Claude Code : CLAUDE.md, règles, agents, hooks, verrous de permissions et script de restauration pour un Mac neuf. Aucun secret.
 - [SkYNewZ/little-snitch-rules](https://github.com/SkYNewZ/little-snitch-rules) - My custom Little Snitch rules
 - [SkYNewZ/calculateur-gonflage-plongee](https://github.com/SkYNewZ/calculateur-gonflage-plongee) - Calculateur de temps de gonflage d&#39;un ensemble de bouteille de plongées (ou autre).
 
 #### 👷 Check out what I'm currently working on
 
 
+- [SkYNewZ/claude-code-setup](https://github.com/SkYNewZ/claude-code-setup) - Ma configuration Claude Code : CLAUDE.md, règles, agents, hooks, verrous de permissions et script de restauration pour un Mac neuf. Aucun secret. (today)
 - [SkYNewZ/sos-vpdive](https://github.com/SkYNewZ/sos-vpdive) - Outil de ticketing pour le Centre de plongée du Pradet pour faciliter la gestion et l&#39;utilisation de VPdive. (1 week ago)
 - [SkYNewZ/mft](https://github.com/SkYNewZ/mft) - Always get the latest FFESSM MFT files and upload them to a Google Drive. Run with GitHub Actions. (2 weeks ago)
 - [SkYNewZ/grove](https://github.com/SkYNewZ/grove) - Native macOS app that lists the git worktrees of all your repos, shows which ones are safe to delete, and opens them in a terminal, Claude Code or their PR/MR in one click. (3 weeks ago)
 - [SkYNewZ/skynewz](https://github.com/SkYNewZ/skynewz) - My personal GitHub Profile (4 weeks ago)
-- [SkYNewZ/streamdeck-sdk](https://github.com/SkYNewZ/streamdeck-sdk) - Golang library to ease writing Stream deck plugins with Go (2 months ago)
 
 #### 🚀 Latest releases I've contributed to
 
