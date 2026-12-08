@@ -31,11 +31,11 @@ I have made the concept of DevOps my favorite field and try to learn a little mo
 
 #### ⭐ Recent stars
 
+- [sybil-solutions/skill-distill](https://github.com/sybil-solutions/skill-distill) - Distill a good Claude Code / Codex session into a skill an open-weight model can follow to reproduce the task (today)
 - [elrandar/tricount-api](https://github.com/elrandar/tricount-api) - Unofficial Python client for the Tricount (bunq) API (1 day ago)
 - [louis49/purgatorius](https://github.com/louis49/purgatorius) - Treemap de votre boîte Gmail pour faire le ménage, sans serveur tiers (1 day ago)
 - [alibaba/open-code-review](https://github.com/alibaba/open-code-review) - Secure, fast, efficient, battle-tested at Alibaba&#39;s scale. Hybrid architecture code review tool: deterministic pipelines &#43; LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible. (1 day ago)
 - [superultrainc/pods](https://github.com/superultrainc/pods) (1 week ago)
-- [realZachi/pg-jev](https://github.com/realZachi/pg-jev) - Ask your Postgres tables questions in plain language. A PostgreSQL extension powered by TypeSafe&#39;s Jev. (1 week ago)
 
 #### ✏️ Recent snippets
 
