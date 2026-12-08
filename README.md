@@ -18,7 +18,7 @@ I have made the concept of DevOps my favorite field and try to learn a little mo
 #### 👷 Check out what I'm currently working on
 
 
-- [SkYNewZ/claude-code-setup](https://github.com/SkYNewZ/claude-code-setup) - Ma configuration Claude Code : CLAUDE.md, règles, agents, hooks, verrous de permissions et script de restauration pour un Mac neuf. Aucun secret. (5 days ago)
+- [SkYNewZ/claude-code-setup](https://github.com/SkYNewZ/claude-code-setup) - Ma configuration Claude Code : CLAUDE.md, règles, agents, hooks, verrous de permissions et script de restauration pour un Mac neuf. Aucun secret. (6 days ago)
 - [SkYNewZ/sos-vpdive](https://github.com/SkYNewZ/sos-vpdive) - Outil de ticketing pour le Centre de plongée du Pradet pour faciliter la gestion et l&#39;utilisation de VPdive. (2 weeks ago)
 - [SkYNewZ/mft](https://github.com/SkYNewZ/mft) - Always get the latest FFESSM MFT files and upload them to a Google Drive. Run with GitHub Actions. (3 weeks ago)
 - [SkYNewZ/grove](https://github.com/SkYNewZ/grove) - Native macOS app that lists the git worktrees of all your repos, shows which ones are safe to delete, and opens them in a terminal, Claude Code or their PR/MR in one click. (1 month ago)
@@ -31,10 +31,10 @@ I have made the concept of DevOps my favorite field and try to learn a little mo
 
 #### ⭐ Recent stars
 
-- [elrandar/tricount-api](https://github.com/elrandar/tricount-api) - Unofficial Python client for the Tricount (bunq) API (today)
-- [louis49/purgatorius](https://github.com/louis49/purgatorius) - Treemap de votre boîte Gmail pour faire le ménage, sans serveur tiers (today)
-- [alibaba/open-code-review](https://github.com/alibaba/open-code-review) - Secure, fast, efficient, battle-tested at Alibaba&#39;s scale. Hybrid architecture code review tool: deterministic pipelines &#43; LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible. (today)
-- [superultrainc/pods](https://github.com/superultrainc/pods) (6 days ago)
+- [elrandar/tricount-api](https://github.com/elrandar/tricount-api) - Unofficial Python client for the Tricount (bunq) API (1 day ago)
+- [louis49/purgatorius](https://github.com/louis49/purgatorius) - Treemap de votre boîte Gmail pour faire le ménage, sans serveur tiers (1 day ago)
+- [alibaba/open-code-review](https://github.com/alibaba/open-code-review) - Secure, fast, efficient, battle-tested at Alibaba&#39;s scale. Hybrid architecture code review tool: deterministic pipelines &#43; LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible. (1 day ago)
+- [superultrainc/pods](https://github.com/superultrainc/pods) (1 week ago)
 - [realZachi/pg-jev](https://github.com/realZachi/pg-jev) - Ask your Postgres tables questions in plain language. A PostgreSQL extension powered by TypeSafe&#39;s Jev. (1 week ago)
 
 #### ✏️ Recent snippets
