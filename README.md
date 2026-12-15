@@ -34,7 +34,7 @@ I have made the concept of DevOps my favorite field and try to learn a little mo
 - [DIYgod/RSSHub](https://github.com/DIYgod/RSSHub) - 🧡 Everything is RSSible (2 days ago)
 - [miurla/morphic](https://github.com/miurla/morphic) - An AI-powered search engine with a generative UI (2 days ago)
 - [sybil-solutions/skill-distill](https://github.com/sybil-solutions/skill-distill) - Distill a good Claude Code / Codex session into a skill an open-weight model can follow to reproduce the task (1 week ago)
-- [elrandar/tricount-api](https://github.com/elrandar/tricount-api) - Unofficial Python client for the Tricount (bunq) API (1 week ago)
+- [elrandar/tricount-api](https://github.com/elrandar/tricount-api) - Unofficial Tricount API client for Python: read, export, back up and automate your tricounts (1 week ago)
 - [louis49/purgatorius](https://github.com/louis49/purgatorius) - Treemap de votre boîte Gmail pour faire le ménage, sans serveur tiers (1 week ago)
 
 #### ✏️ Recent snippets
