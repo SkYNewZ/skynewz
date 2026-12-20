@@ -18,9 +18,9 @@ I have made the concept of DevOps my favorite field and try to learn a little mo
 #### 👷 Check out what I'm currently working on
 
 
-- [SkYNewZ/claude-code-setup](https://github.com/SkYNewZ/claude-code-setup) - Ma configuration Claude Code : CLAUDE.md, règles, agents, hooks, verrous de permissions et script de restauration pour un Mac neuf. Aucun secret. (1 day ago)
-- [SkYNewZ/sos-vpdive](https://github.com/SkYNewZ/sos-vpdive) - Outil de ticketing pour le Centre de plongée du Pradet pour faciliter la gestion et l&#39;utilisation de VPdive. (6 days ago)
-- [SkYNewZ/instagram-rss](https://github.com/SkYNewZ/instagram-rss) - RSS feeds of Instagram accounts, one entry per post with an AI summary of what is said in the video (6 days ago)
+- [SkYNewZ/claude-code-setup](https://github.com/SkYNewZ/claude-code-setup) - Ma configuration Claude Code : CLAUDE.md, règles, agents, hooks, verrous de permissions et script de restauration pour un Mac neuf. Aucun secret. (2 days ago)
+- [SkYNewZ/sos-vpdive](https://github.com/SkYNewZ/sos-vpdive) - Outil de ticketing pour le Centre de plongée du Pradet pour faciliter la gestion et l&#39;utilisation de VPdive. (1 week ago)
+- [SkYNewZ/instagram-rss](https://github.com/SkYNewZ/instagram-rss) - RSS feeds of Instagram accounts, one entry per post with an AI summary of what is said in the video (1 week ago)
 - [SkYNewZ/mft](https://github.com/SkYNewZ/mft) - Always get the latest FFESSM MFT files and upload them to a Google Drive. Run with GitHub Actions. (1 month ago)
 - [SkYNewZ/grove](https://github.com/SkYNewZ/grove) - Native macOS app that lists the git worktrees of all your repos, shows which ones are safe to delete, and opens them in a terminal, Claude Code or their PR/MR in one click. (1 month ago)
 
@@ -31,10 +31,10 @@ I have made the concept of DevOps my favorite field and try to learn a little mo
 
 #### ⭐ Recent stars
 
-- [tailscale/tailscale](https://github.com/tailscale/tailscale) - The easiest, most secure way to use WireGuard and 2FA. (1 day ago)
-- [saadkamal/opensky](https://github.com/saadkamal/opensky) - The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper. (3 days ago)
-- [DIYgod/RSSHub](https://github.com/DIYgod/RSSHub) - 🧡 Everything is RSSible (6 days ago)
-- [miurla/morphic](https://github.com/miurla/morphic) - An AI-powered search engine with a generative UI (6 days ago)
+- [tailscale/tailscale](https://github.com/tailscale/tailscale) - The easiest, most secure way to use WireGuard and 2FA. (2 days ago)
+- [saadkamal/opensky](https://github.com/saadkamal/opensky) - The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper. (4 days ago)
+- [DIYgod/RSSHub](https://github.com/DIYgod/RSSHub) - 🧡 Everything is RSSible (1 week ago)
+- [miurla/morphic](https://github.com/miurla/morphic) - An AI-powered search engine with a generative UI (1 week ago)
 - [sybil-solutions/skill-distill](https://github.com/sybil-solutions/skill-distill) - Distill a good Claude Code / Codex session into a skill an open-weight model can follow to reproduce the task (1 week ago)
 
 #### ✏️ Recent snippets
