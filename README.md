@@ -18,8 +18,8 @@ I have made the concept of DevOps my favorite field and try to learn a little mo
 #### 👷 Check out what I'm currently working on
 
 
-- [SkYNewZ/instagram-rss](https://github.com/SkYNewZ/instagram-rss) - RSS feeds of Instagram accounts, one entry per post with an AI summary of what is said in the video (1 day ago)
-- [SkYNewZ/claude-code-setup](https://github.com/SkYNewZ/claude-code-setup) - Ma configuration Claude Code : CLAUDE.md, règles, agents, hooks, verrous de permissions et script de restauration pour un Mac neuf. Aucun secret. (3 days ago)
+- [SkYNewZ/instagram-rss](https://github.com/SkYNewZ/instagram-rss) - RSS feeds of Instagram accounts, one entry per post with an AI summary of what is said in the video (2 days ago)
+- [SkYNewZ/claude-code-setup](https://github.com/SkYNewZ/claude-code-setup) - Ma configuration Claude Code : CLAUDE.md, règles, agents, hooks, verrous de permissions et script de restauration pour un Mac neuf. Aucun secret. (4 days ago)
 - [SkYNewZ/sos-vpdive](https://github.com/SkYNewZ/sos-vpdive) - Outil de ticketing pour le Centre de plongée du Pradet pour faciliter la gestion et l&#39;utilisation de VPdive. (1 week ago)
 - [SkYNewZ/mft](https://github.com/SkYNewZ/mft) - Always get the latest FFESSM MFT files and upload them to a Google Drive. Run with GitHub Actions. (1 month ago)
 - [SkYNewZ/grove](https://github.com/SkYNewZ/grove) - Native macOS app that lists the git worktrees of all your repos, shows which ones are safe to delete, and opens them in a terminal, Claude Code or their PR/MR in one click. (1 month ago)
@@ -31,11 +31,11 @@ I have made the concept of DevOps my favorite field and try to learn a little mo
 
 #### ⭐ Recent stars
 
-- [backnotprop/pstack](https://github.com/backnotprop/pstack) - Use pstack with claude, codex, pi, antigravity - Skills and principles for rigorous AI-assisted engineering (today)
-- [cursor/plugins](https://github.com/cursor/plugins) - Cursor plugin specification and official plugins (today)
-- [bcsutar/BambuddyTray](https://github.com/bcsutar/BambuddyTray) - Native macOS menu bar companion for Bambuddy. Monitor your Bambu Lab printers locally with live status badges and no cloud dependency. (today)
-- [clabeuhtegrite/bambuddy-pocket](https://github.com/clabeuhtegrite/bambuddy-pocket) - BamPocket — native SwiftUI iOS/iPad client for the self-hosted Bambuddy 3D-printer manager (Bambu Lab). Real-time monitoring, controls, queue, archives, camera, library/projects, print launch &amp; slicing. Third-party, unaffiliated. AGPL-3.0. (today)
-- [TheSpaghettiDetective/obico-server](https://github.com/TheSpaghettiDetective/obico-server) - Open-source AI failure detection and remote monitoring for 3D printers running OctoPrint or Klipper. Self-host it on your own computer. (today)
+- [backnotprop/pstack](https://github.com/backnotprop/pstack) - Use pstack with claude, codex, pi, antigravity - Skills and principles for rigorous AI-assisted engineering (1 day ago)
+- [cursor/plugins](https://github.com/cursor/plugins) - Cursor plugin specification and official plugins (1 day ago)
+- [bcsutar/BambuddyTray](https://github.com/bcsutar/BambuddyTray) - Native macOS menu bar companion for Bambuddy. Monitor your Bambu Lab printers locally with live status badges and no cloud dependency. (1 day ago)
+- [clabeuhtegrite/bambuddy-pocket](https://github.com/clabeuhtegrite/bambuddy-pocket) - BamPocket — native SwiftUI iOS/iPad client for the self-hosted Bambuddy 3D-printer manager (Bambu Lab). Real-time monitoring, controls, queue, archives, camera, library/projects, print launch &amp; slicing. Third-party, unaffiliated. AGPL-3.0. (1 day ago)
+- [TheSpaghettiDetective/obico-server](https://github.com/TheSpaghettiDetective/obico-server) - Open-source AI failure detection and remote monitoring for 3D printers running OctoPrint or Klipper. Self-host it on your own computer. (1 day ago)
 
 #### ✏️ Recent snippets
 
