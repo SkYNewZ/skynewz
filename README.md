@@ -31,11 +31,11 @@ I have made the concept of DevOps my favorite field and try to learn a little mo
 
 #### ⭐ Recent stars
 
+- [hoangsonww/Claude-Code-Agent-Monitor](https://github.com/hoangsonww/Claude-Code-Agent-Monitor) - 🚀 A real-time monitoring dashboard for Claude Code &amp; Codex, built with SQLite3, Node.js, Express, React, Vite, TailwindCSS, &amp; WebSockets. It tracks sessions, agent activity, tool usage, and subagent orchestration, providing live analytics, a Kanban status board, status notifications, a cute buddy, &amp; an interactive web UI/MacOS/Windows native app. (today)
 - [backnotprop/pstack](https://github.com/backnotprop/pstack) - Use pstack with claude, codex, pi, antigravity - Skills and principles for rigorous AI-assisted engineering (1 day ago)
 - [cursor/plugins](https://github.com/cursor/plugins) - Cursor plugin specification and official plugins (1 day ago)
 - [bcsutar/BambuddyTray](https://github.com/bcsutar/BambuddyTray) - Native macOS menu bar companion for Bambuddy. Monitor your Bambu Lab printers locally with live status badges and no cloud dependency. (1 day ago)
 - [clabeuhtegrite/bambuddy-pocket](https://github.com/clabeuhtegrite/bambuddy-pocket) - BamPocket — native SwiftUI iOS/iPad client for the self-hosted Bambuddy 3D-printer manager (Bambu Lab). Real-time monitoring, controls, queue, archives, camera, library/projects, print launch &amp; slicing. Third-party, unaffiliated. AGPL-3.0. (1 day ago)
-- [TheSpaghettiDetective/obico-server](https://github.com/TheSpaghettiDetective/obico-server) - Open-source AI failure detection and remote monitoring for 3D printers running OctoPrint or Klipper. Self-host it on your own computer. (1 day ago)
 
 #### ✏️ Recent snippets
 
