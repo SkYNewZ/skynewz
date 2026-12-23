@@ -6,6 +6,7 @@ I have made the concept of DevOps my favorite field and try to learn a little mo
 #### 💻 My latest projects
 
 
+- [SkYNewZ/vigie](https://github.com/SkYNewZ/vigie) - Little divers on your Mac screen show what your Claude Code, Codex and Antigravity agents are doing.
 - [SkYNewZ/instagram-rss](https://github.com/SkYNewZ/instagram-rss) - RSS feeds of Instagram accounts, one entry per post with an AI summary of what is said in the video
 - [SkYNewZ/grove](https://github.com/SkYNewZ/grove) - Native macOS app that lists the git worktrees of all your repos, shows which ones are safe to delete, and opens them in a terminal, Claude Code or their PR/MR in one click.
 - [SkYNewZ/sos-vpdive](https://github.com/SkYNewZ/sos-vpdive) - Outil de ticketing pour le Centre de plongée du Pradet pour faciliter la gestion et l&#39;utilisation de VPdive.
@@ -13,16 +14,15 @@ I have made the concept of DevOps my favorite field and try to learn a little mo
 - [SkYNewZ/maree](https://github.com/SkYNewZ/maree) - App iOS native (SwiftUI) de consultation hors ligne de fiches d&#39;espèces sous-marines
 - [SkYNewZ/claude-code-qwen](https://github.com/SkYNewZ/claude-code-qwen) - Try to use Qwen with Claude Code
 - [SkYNewZ/claude-code-setup](https://github.com/SkYNewZ/claude-code-setup) - Ma configuration Claude Code : CLAUDE.md, règles, agents, hooks, verrous de permissions et script de restauration pour un Mac neuf. Aucun secret.
-- [SkYNewZ/little-snitch-rules](https://github.com/SkYNewZ/little-snitch-rules) - My custom Little Snitch rules
 
 #### 👷 Check out what I'm currently working on
 
 
+- [SkYNewZ/vigie](https://github.com/SkYNewZ/vigie) - Little divers on your Mac screen show what your Claude Code, Codex and Antigravity agents are doing. (today)
 - [SkYNewZ/sos-vpdive](https://github.com/SkYNewZ/sos-vpdive) - Outil de ticketing pour le Centre de plongée du Pradet pour faciliter la gestion et l&#39;utilisation de VPdive. (1 day ago)
 - [SkYNewZ/instagram-rss](https://github.com/SkYNewZ/instagram-rss) - RSS feeds of Instagram accounts, one entry per post with an AI summary of what is said in the video (3 days ago)
 - [SkYNewZ/claude-code-setup](https://github.com/SkYNewZ/claude-code-setup) - Ma configuration Claude Code : CLAUDE.md, règles, agents, hooks, verrous de permissions et script de restauration pour un Mac neuf. Aucun secret. (5 days ago)
 - [SkYNewZ/mft](https://github.com/SkYNewZ/mft) - Always get the latest FFESSM MFT files and upload them to a Google Drive. Run with GitHub Actions. (1 month ago)
-- [SkYNewZ/grove](https://github.com/SkYNewZ/grove) - Native macOS app that lists the git worktrees of all your repos, shows which ones are safe to delete, and opens them in a terminal, Claude Code or their PR/MR in one click. (1 month ago)
 
 #### 🚀 Latest releases I've contributed to
 
