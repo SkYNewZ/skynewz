@@ -18,10 +18,10 @@ I have made the concept of DevOps my favorite field and try to learn a little mo
 #### 👷 Check out what I'm currently working on
 
 
-- [SkYNewZ/claude-code-setup](https://github.com/SkYNewZ/claude-code-setup) - Ma configuration Claude Code : CLAUDE.md, règles, agents, hooks, verrous de permissions et script de restauration pour un Mac neuf. Aucun secret. (today)
-- [SkYNewZ/vigie](https://github.com/SkYNewZ/vigie) - Little divers on your Mac screen show what your Claude Code, Codex and Antigravity agents are doing. (1 day ago)
-- [SkYNewZ/sos-vpdive](https://github.com/SkYNewZ/sos-vpdive) - Outil de ticketing pour le Centre de plongée du Pradet pour faciliter la gestion et l&#39;utilisation de VPdive. (1 day ago)
-- [SkYNewZ/instagram-rss](https://github.com/SkYNewZ/instagram-rss) - RSS feeds of Instagram accounts, one entry per post with an AI summary of what is said in the video (4 days ago)
+- [SkYNewZ/claude-code-setup](https://github.com/SkYNewZ/claude-code-setup) - Ma configuration Claude Code : CLAUDE.md, règles, agents, hooks, verrous de permissions et script de restauration pour un Mac neuf. Aucun secret. (1 day ago)
+- [SkYNewZ/vigie](https://github.com/SkYNewZ/vigie) - Little divers on your Mac screen show what your Claude Code, Codex and Antigravity agents are doing. (2 days ago)
+- [SkYNewZ/sos-vpdive](https://github.com/SkYNewZ/sos-vpdive) - Outil de ticketing pour le Centre de plongée du Pradet pour faciliter la gestion et l&#39;utilisation de VPdive. (2 days ago)
+- [SkYNewZ/instagram-rss](https://github.com/SkYNewZ/instagram-rss) - RSS feeds of Instagram accounts, one entry per post with an AI summary of what is said in the video (5 days ago)
 - [SkYNewZ/mft](https://github.com/SkYNewZ/mft) - Always get the latest FFESSM MFT files and upload them to a Google Drive. Run with GitHub Actions. (1 month ago)
 
 #### 🚀 Latest releases I've contributed to
@@ -31,11 +31,11 @@ I have made the concept of DevOps my favorite field and try to learn a little mo
 
 #### ⭐ Recent stars
 
-- [hoangsonww/Claude-Code-Agent-Monitor](https://github.com/hoangsonww/Claude-Code-Agent-Monitor) - 🚀 A real-time monitoring dashboard for Claude Code &amp; Codex, built with SQLite3, Node.js, Express, React, Vite, TailwindCSS, &amp; WebSockets. It tracks sessions, agent activity, tool usage, and subagent orchestration, providing live analytics, a Kanban status board, status notifications, a cute buddy, &amp; an interactive web UI/MacOS/Windows native app. (2 days ago)
-- [backnotprop/pstack](https://github.com/backnotprop/pstack) - Use pstack with claude, codex, pi, antigravity - Skills and principles for rigorous AI-assisted engineering (3 days ago)
-- [cursor/plugins](https://github.com/cursor/plugins) - Cursor plugin specification and official plugins (3 days ago)
-- [bcsutar/BambuddyTray](https://github.com/bcsutar/BambuddyTray) - Native macOS menu bar companion for Bambuddy. Monitor your Bambu Lab printers locally with live status badges and no cloud dependency. (3 days ago)
-- [clabeuhtegrite/bambuddy-pocket](https://github.com/clabeuhtegrite/bambuddy-pocket) - BamPocket — native SwiftUI iOS/iPad client for the self-hosted Bambuddy 3D-printer manager (Bambu Lab). Real-time monitoring, controls, queue, archives, camera, library/projects, print launch &amp; slicing. Third-party, unaffiliated. AGPL-3.0. (3 days ago)
+- [hoangsonww/Claude-Code-Agent-Monitor](https://github.com/hoangsonww/Claude-Code-Agent-Monitor) - 🚀 A real-time monitoring dashboard for Claude Code &amp; Codex, built with SQLite3, Node.js, Express, React, Vite, TailwindCSS, &amp; WebSockets. It tracks sessions, agent activity, tool usage, and subagent orchestration, providing live analytics, a Kanban status board, status notifications, a cute buddy, &amp; an interactive web UI/MacOS/Windows native app. (3 days ago)
+- [backnotprop/pstack](https://github.com/backnotprop/pstack) - Use pstack with claude, codex, pi, antigravity - Skills and principles for rigorous AI-assisted engineering (4 days ago)
+- [cursor/plugins](https://github.com/cursor/plugins) - Cursor plugin specification and official plugins (4 days ago)
+- [bcsutar/BambuddyTray](https://github.com/bcsutar/BambuddyTray) - Native macOS menu bar companion for Bambuddy. Monitor your Bambu Lab printers locally with live status badges and no cloud dependency. (4 days ago)
+- [clabeuhtegrite/bambuddy-pocket](https://github.com/clabeuhtegrite/bambuddy-pocket) - BamPocket — native SwiftUI iOS/iPad client for the self-hosted Bambuddy 3D-printer manager (Bambu Lab). Real-time monitoring, controls, queue, archives, camera, library/projects, print launch &amp; slicing. Third-party, unaffiliated. AGPL-3.0. (4 days ago)
 
 #### ✏️ Recent snippets
 
