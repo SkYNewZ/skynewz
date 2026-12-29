@@ -18,7 +18,7 @@ I have made the concept of DevOps my favorite field and try to learn a little mo
 #### 👷 Check out what I'm currently working on
 
 
-- [SkYNewZ/claude-code-setup](https://github.com/SkYNewZ/claude-code-setup) - Ma configuration Claude Code : CLAUDE.md, règles, agents, hooks, verrous de permissions et script de restauration pour un Mac neuf. Aucun secret. (2 days ago)
+- [SkYNewZ/claude-code-setup](https://github.com/SkYNewZ/claude-code-setup) - Ma configuration Claude Code : CLAUDE.md, règles, agents, hooks, verrous de permissions et script de restauration pour un Mac neuf. Aucun secret. (today)
 - [SkYNewZ/vigie](https://github.com/SkYNewZ/vigie) - Little divers on your Mac screen show what your Claude Code, Codex and Antigravity agents are doing. (6 days ago)
 - [SkYNewZ/sos-vpdive](https://github.com/SkYNewZ/sos-vpdive) - Outil de ticketing pour le Centre de plongée du Pradet pour faciliter la gestion et l&#39;utilisation de VPdive. (6 days ago)
 - [SkYNewZ/instagram-rss](https://github.com/SkYNewZ/instagram-rss) - RSS feeds of Instagram accounts, one entry per post with an AI summary of what is said in the video (1 week ago)
