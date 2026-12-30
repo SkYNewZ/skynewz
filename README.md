@@ -21,8 +21,8 @@ I have made the concept of DevOps my favorite field and try to learn a little mo
 - [SkYNewZ/sos-vpdive](https://github.com/SkYNewZ/sos-vpdive) - Outil de ticketing pour le Centre de plongée du Pradet pour faciliter la gestion et l&#39;utilisation de VPdive. (today)
 - [SkYNewZ/sillage](https://github.com/SkYNewZ/sillage) - A local project dashboard for macOS and OrbStack. Track Git repositories, CI failures and pull requests across forges. (today)
 - [SkYNewZ/instagram-rss](https://github.com/SkYNewZ/instagram-rss) - RSS feeds of Instagram accounts, one entry per post with an AI summary of what is said in the video (today)
+- [SkYNewZ/t3-cloud](https://github.com/SkYNewZ/t3-cloud) - One command turns a fresh Ubuntu or Debian server into a private development machine for coding agents (today)
 - [SkYNewZ/claude-code-setup](https://github.com/SkYNewZ/claude-code-setup) - Ma configuration Claude Code : CLAUDE.md, règles, agents, hooks, verrous de permissions et script de restauration pour un Mac neuf. Aucun secret. (1 day ago)
-- [SkYNewZ/t3-cloud](https://github.com/SkYNewZ/t3-cloud) - One command turns a fresh Ubuntu or Debian server into a private development machine for coding agents (1 day ago)
 
 #### 🚀 Latest releases I've contributed to
 
