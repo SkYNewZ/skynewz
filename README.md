@@ -31,11 +31,11 @@ I have made the concept of DevOps my favorite field and try to learn a little mo
 
 #### ⭐ Recent stars
 
+- [akamai/akr](https://github.com/akamai/akr) - Akamai MFA CLI and SSH Agent (v2) (today)
 - [crabrowser/cra](https://github.com/crabrowser/cra) - The open-source Arc replacement for macOS, and Arc Search&#39;s on iPhone (App Store). Spaces, pinned tabs, split view, Little Windows and Arc&#39;s shortcuts on Chromium, with your Arc sidebar imported in one go. (1 day ago)
 - [pingdotgg/t3code](https://github.com/pingdotgg/t3code) - The best way to control Claude Code, Codex and more from any computer or phone (3 days ago)
 - [hoangsonww/Claude-Code-Agent-Monitor](https://github.com/hoangsonww/Claude-Code-Agent-Monitor) - 🚀 A real-time monitoring dashboard for Claude Code &amp; Codex, built with SQLite3, Node.js, Express, React, Vite, TailwindCSS, &amp; WebSockets. It tracks sessions, agent activity, tool usage, and subagent orchestration, providing live analytics, a Kanban status board, status notifications, a cute buddy, &amp; an interactive web UI/MacOS/Windows native app. (1 week ago)
 - [backnotprop/pstack](https://github.com/backnotprop/pstack) - Use pstack with claude, codex, pi, antigravity - Skills and principles for rigorous AI-assisted engineering (1 week ago)
-- [cursor/plugins](https://github.com/cursor/plugins) - Cursor plugin specification and official plugins (1 week ago)
 
 #### ✏️ Recent snippets
 
