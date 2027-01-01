@@ -18,11 +18,11 @@ I have made the concept of DevOps my favorite field and try to learn a little mo
 #### 👷 Check out what I'm currently working on
 
 
-- [SkYNewZ/forge-runner-autoscale](https://github.com/SkYNewZ/forge-runner-autoscale) - Scale temporary Linux CI runners on Hetzner Cloud with time windows, spending limits and a self-hosted Go dashboard. (today)
-- [SkYNewZ/claude-code-setup](https://github.com/SkYNewZ/claude-code-setup) - Ma configuration Claude Code : CLAUDE.md, règles, agents, hooks, verrous de permissions et script de restauration pour un Mac neuf. Aucun secret. (today)
-- [SkYNewZ/t3-cloud](https://github.com/SkYNewZ/t3-cloud) - One command turns a fresh Ubuntu or Debian server into a private development machine for coding agents (today)
-- [SkYNewZ/sos-vpdive](https://github.com/SkYNewZ/sos-vpdive) - Outil de ticketing pour le Centre de plongée du Pradet pour faciliter la gestion et l&#39;utilisation de VPdive. (1 day ago)
-- [SkYNewZ/sillage](https://github.com/SkYNewZ/sillage) - A local project dashboard for macOS and OrbStack. Track Git repositories, CI failures and pull requests across forges. (1 day ago)
+- [SkYNewZ/forge-runner-autoscale](https://github.com/SkYNewZ/forge-runner-autoscale) - Scale temporary Linux CI runners on Hetzner Cloud with time windows, spending limits and a self-hosted Go dashboard. (1 day ago)
+- [SkYNewZ/claude-code-setup](https://github.com/SkYNewZ/claude-code-setup) - Ma configuration Claude Code : CLAUDE.md, règles, agents, hooks, verrous de permissions et script de restauration pour un Mac neuf. Aucun secret. (1 day ago)
+- [SkYNewZ/t3-cloud](https://github.com/SkYNewZ/t3-cloud) - One command turns a fresh Ubuntu or Debian server into a private development machine for coding agents (1 day ago)
+- [SkYNewZ/sos-vpdive](https://github.com/SkYNewZ/sos-vpdive) - Outil de ticketing pour le Centre de plongée du Pradet pour faciliter la gestion et l&#39;utilisation de VPdive. (2 days ago)
+- [SkYNewZ/sillage](https://github.com/SkYNewZ/sillage) - A local project dashboard for macOS and OrbStack. Track Git repositories, CI failures and pull requests across forges. (2 days ago)
 
 #### 🚀 Latest releases I've contributed to
 
@@ -31,9 +31,9 @@ I have made the concept of DevOps my favorite field and try to learn a little mo
 
 #### ⭐ Recent stars
 
-- [akamai/akr](https://github.com/akamai/akr) - Akamai MFA CLI and SSH Agent (v2) (1 day ago)
-- [crabrowser/cra](https://github.com/crabrowser/cra) - The open-source Arc replacement for macOS, and Arc Search&#39;s on iPhone (App Store). Spaces, pinned tabs, split view, Little Windows and Arc&#39;s shortcuts on Chromium, with your Arc sidebar imported in one go. (2 days ago)
-- [pingdotgg/t3code](https://github.com/pingdotgg/t3code) - The best way to control Claude Code, Codex and more from any computer or phone (4 days ago)
+- [akamai/akr](https://github.com/akamai/akr) - Akamai MFA CLI and SSH Agent (v2) (2 days ago)
+- [crabrowser/cra](https://github.com/crabrowser/cra) - The open-source Arc replacement for macOS, and Arc Search&#39;s on iPhone (App Store). Spaces, pinned tabs, split view, Little Windows and Arc&#39;s shortcuts on Chromium, with your Arc sidebar imported in one go. (3 days ago)
+- [pingdotgg/t3code](https://github.com/pingdotgg/t3code) - The best way to control Claude Code, Codex and more from any computer or phone (5 days ago)
 - [hoangsonww/Claude-Code-Agent-Monitor](https://github.com/hoangsonww/Claude-Code-Agent-Monitor) - 🚀 A real-time monitoring dashboard for Claude Code &amp; Codex, built with SQLite3, Node.js, Express, React, Vite, TailwindCSS, &amp; WebSockets. It tracks sessions, agent activity, tool usage, and subagent orchestration, providing live analytics, a Kanban status board, status notifications, a cute buddy, &amp; an interactive web UI/MacOS/Windows native app. (1 week ago)
 - [backnotprop/pstack](https://github.com/backnotprop/pstack) - Use pstack with claude, codex, pi, antigravity - Skills and principles for rigorous AI-assisted engineering (1 week ago)
 
